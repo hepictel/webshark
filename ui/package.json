@@ -61,8 +61,11 @@
   "overrides": {
     "@modelcontextprotocol/sdk": "1.31.0",
     "piscina": "5.3.2",
-    "qs": "6.15.2",
+    "qs": "6.16.1",
     "ws": "8.21.0",
-    "css-what": "8.1.0"
+    "css-what": "8.1.0",
+    "follow-redirects": "1.16.2",
+    "vite": "8.3.7",
+    "fast-uri": "3.1.9"
   }
 }
