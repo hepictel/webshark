@@ -1,0 +1,22 @@
+TAP version 14
+# Subtest: localhost and loopback are trustworthy
+    ok 1 - should be equal
+    ok 2 - should be equal
+    ok 3 - should be equal
+    1..3
+ok 1 - localhost and loopback are trustworthy # time=26.669ms
+
+# Subtest: LAN HTTP hostnames are not trustworthy
+    ok 1 - should be equal
+    ok 2 - should be equal
+    1..2
+ok 2 - LAN HTTP hostnames are not trustworthy # time=4.642ms
+
+# Subtest: https and forwarded https are trustworthy
+    ok 1 - should be equal
+    ok 2 - should be equal
+    1..2
+ok 3 - https and forwarded https are trustworthy # time=4.626ms
+
+1..3
+# time=145.321ms

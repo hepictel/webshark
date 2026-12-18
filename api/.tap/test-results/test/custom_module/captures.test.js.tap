@@ -1,0 +1,46 @@
+TAP version 14
+# Subtest: accepts pcap, pcapng, and cap extensions
+    ok 1 - should be equal
+    ok 2 - should be equal
+    ok 3 - should be equal
+    ok 4 - should be equal
+    ok 5 - should be equal
+    1..5
+ok 1 - accepts pcap, pcapng, and cap extensions # time=23.883ms
+
+# Subtest: basename sanitizes nested upload names
+    ok 1 - should be equal
+    ok 2 - expected to throw
+    1..2
+ok 2 - basename sanitizes nested upload names # time=4.925ms
+
+# Subtest: watch SSE event format
+    ok 1 - should be equal
+    1..1
+ok 3 - watch SSE event format # time=1.945ms
+
+# Subtest: capture change kind for grow/truncate
+    ok 1 - should be equal
+    ok 2 - should be equal
+    ok 3 - should be equal
+    ok 4 - should be equal
+    1..4
+ok 4 - capture change kind for grow/truncate # time=3.989ms
+
+# Subtest: lists pcapng, pcap, and cap; skips other files
+    ok 1 - should be equal
+    ok 2 - should be equal
+    ok 3 - should be equivalent
+    ok 4 - should be equal
+    ok 5 - should be equal
+    1..5
+ok 5 - lists pcapng, pcap, and cap; skips other files # time=26.495ms
+
+# Subtest: lists extensionless pcap files by magic
+    ok 1 - should be equal
+    ok 2 - should be equal
+    1..2
+ok 6 - lists extensionless pcap files by magic # time=11.087ms
+
+1..6
+# time=165.686ms
