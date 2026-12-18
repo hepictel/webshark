@@ -7,6 +7,7 @@ ui/dist
 ui/coverage
 api/coverage
 api/.nyc_output
+api/.tap/
 web/
 captures/
 *.pcap
